@@ -1,16 +1,16 @@
 lockVersion: 2.0.0
-id: 6c1420eb-87d9-4a2d-8070-74ae75889cde
+id: 44c25aae-4b2b-40e7-9b6b-5ad21ffb2043
 management:
-  docChecksum: f1c56cfca99f448484b175893fa06baf
+  docChecksum: 184479681346912c8dbcc625f8ad0c36
   docVersion: "1.0"
   speakeasyVersion: 1.802.0
   generationVersion: 2.948.4
-  releaseVersion: 2.1.58
-  configChecksum: dc99f83a8262e06d035e68845073b967
+  releaseVersion: 2.1.59
+  configChecksum: ccadc2ec0282dd0c6f04244cd38a3405
 persistentEdits:
-  generation_id: c5daf55b-4997-4c53-97e8-961a21b678a7
-  pristine_commit_hash: 54bb52507740c37ef697ac97508e41d67840a31a
-  pristine_tree_hash: bab061845b9b82d8cc5cd2a117d48c01254e4312
+  generation_id: f77c7c4c-f82d-4859-ad10-4c64b5a3d2b1
+  pristine_commit_hash: f9f2a726af97d7626d80e7cd8ba2f8aa5e45d824
+  pristine_tree_hash: 652caca439307965026cc9fb6c4392a0389d5da1
 features:
   go:
     additionalDependencies: 0.1.0
@@ -11365,8 +11365,8 @@ trackedFiles:
     pristine_git_object: 8e222efb571d3c4e7c243e1c2fe5f4327db66642
   tirdad.go:
     id: 68ff2a13be69
-    last_write_checksum: sha1:2f9b31a5f309d16aee41391df77b1b2519de60ff
-    pristine_git_object: 809dc334b60acf4c7b580aed9b30ebe3ba460d1d
+    last_write_checksum: sha1:9fb61c0789f3ec0ab0c96684d60cb8bfe0aee967
+    pristine_git_object: 6c4c8a30673446f48f5a1898431f07b567c60336
   transactions.go:
     id: e48bd0c328ca
     last_write_checksum: sha1:bec2e369da22b0801a16fd046ec232fea1d89685
